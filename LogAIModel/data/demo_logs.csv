@@ -1,0 +1,1001 @@
+message,label
+Service {service_name} started on port {port},0
+User {user_id} logged out successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+User {user_id} accessed resource {resource},0
+Backup completed for database {db_name},0
+API rate limit check passed for user {user_id},0
+ALERT: Potential SQL injection attempt from {ip_address},1
+Health check passed for service {service_name},0
+ALERT: Suspicious activity detected from {ip_address},1
+Database connection established for user {user_id},0
+API rate limit check passed for user {user_id},0
+ERROR: File {filename} not found during upload,1
+ALERT: Multiple failed login attempts for user {user_id},1
+ERROR: SSL certificate expired for {domain},1
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: Invalid authentication token for user {user_id},1
+HTTP POST request to {endpoint} completed successfully,0
+API rate limit check passed for user {user_id},0
+API rate limit check passed for user {user_id},0
+Configuration loaded from {config_file},0
+Background task {task_name} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: Invalid authentication token for user {user_id},1
+ERROR: Unauthorized access attempt from {ip_address},1
+CRITICAL: Disk space critically low: 93%,1
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} accessed resource {resource},0
+User {user_id} accessed resource {resource},0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+Database connection established for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} logged out successfully,0
+ERROR: API rate limit exceeded for user {user_id},1
+Configuration loaded from {config_file},0
+Configuration loaded from {config_file},0
+Health check passed for service {service_name},0
+Backup completed for database {db_name},0
+CRITICAL: Database connection failed after 10 retries,1
+Backup completed for database {db_name},0
+User {user_id} successfully logged in from {ip_address},0
+CRITICAL: Database connection failed after 10 retries,1
+Background task {task_name} completed successfully,0
+Service {service_name} started on port {port},0
+CRITICAL: Database connection failed after 10 retries,1
+User {user_id} accessed resource {resource},0
+ERROR: Unauthorized access attempt from {ip_address},1
+Backup completed for database {db_name},0
+HTTP POST request to {endpoint} completed successfully,0
+Backup completed for database {db_name},0
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+User {user_id} successfully logged in from {ip_address},0
+Email sent to {email} successfully,0
+ALERT: Unusual data access pattern detected,1
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+Cache hit for key {cache_key},0
+Database connection established for user {user_id},0
+Health check passed for service {service_name},0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+Database connection established for user {user_id},0
+User {user_id} accessed resource {resource},0
+Health check passed for service {service_name},0
+User {user_id} accessed resource {resource},0
+User {user_id} logged out successfully,0
+Cache hit for key {cache_key},0
+Cache hit for key {cache_key},0
+User {user_id} accessed resource {resource},0
+Configuration loaded from {config_file},0
+User {user_id} logged out successfully,0
+Email sent to {email} successfully,0
+Cache hit for key {cache_key},0
+Background task {task_name} completed successfully,0
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+Background task {task_name} completed successfully,0
+User {user_id} logged out successfully,0
+API rate limit check passed for user {user_id},0
+CRITICAL: Data corruption detected in {db_name},1
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+User {user_id} accessed resource {resource},0
+Cache hit for key {cache_key},0
+Cache hit for key {cache_key},0
+File {filename} uploaded successfully by user {user_id},0
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+Cache hit for key {cache_key},0
+Backup completed for database {db_name},0
+User {user_id} accessed resource {resource},0
+ALERT: Unusual data access pattern detected,1
+Email sent to {email} successfully,0
+Cache hit for key {cache_key},0
+ERROR: Invalid authentication token for user {user_id},1
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+Health check passed for service {service_name},0
+Service {service_name} started on port {port},0
+ERROR: Invalid authentication token for user {user_id},1
+User {user_id} accessed resource {resource},0
+ERROR: Invalid authentication token for user {user_id},1
+Database connection established for user {user_id},0
+CRITICAL: Disk space critically low: 93%,1
+ERROR: Unauthorized access attempt from {ip_address},1
+ERROR: Unauthorized access attempt from {ip_address},1
+Health check passed for service {service_name},0
+HTTP GET request to {endpoint} returned status 200,0
+Service {service_name} started on port {port},0
+ERROR: Invalid authentication token for user {user_id},1
+User {user_id} successfully logged in from {ip_address},0
+HTTP POST request to {endpoint} completed successfully,0
+CRITICAL: Database connection failed after 5 retries,1
+HTTP GET request to {endpoint} returned status 200,0
+Email sent to {email} successfully,0
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+ERROR: Unauthorized access attempt from {ip_address},1
+ERROR: Network timeout connecting to {service_name},1
+Database connection established for user {user_id},0
+ERROR: Unauthorized access attempt from {ip_address},1
+API rate limit check passed for user {user_id},0
+ERROR: Invalid authentication token for user {user_id},1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} logged out successfully,0
+Cache hit for key {cache_key},0
+User {user_id} accessed resource {resource},0
+Email sent to {email} successfully,0
+Background task {task_name} completed successfully,0
+Service {service_name} started on port {port},0
+Backup completed for database {db_name},0
+Database connection established for user {user_id},0
+ALERT: Multiple failed login attempts for user {user_id},1
+ERROR: Network timeout connecting to {service_name},1
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+Health check passed for service {service_name},0
+ERROR: SSL certificate expired for {domain},1
+Service {service_name} started on port {port},0
+User {user_id} logged out successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+CRITICAL: Data corruption detected in {db_name},1
+User {user_id} accessed resource {resource},0
+ALERT: Unusual data access pattern detected,1
+Database connection established for user {user_id},0
+User {user_id} accessed resource {resource},0
+Health check passed for service {service_name},0
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: File {filename} not found during upload,1
+File {filename} uploaded successfully by user {user_id},0
+Health check passed for service {service_name},0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+ERROR: Network timeout connecting to {service_name},1
+Cache hit for key {cache_key},0
+User {user_id} logged out successfully,0
+Configuration loaded from {config_file},0
+Backup completed for database {db_name},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+API rate limit check passed for user {user_id},0
+Health check passed for service {service_name},0
+CRITICAL: Data corruption detected in {db_name},1
+Service {service_name} started on port {port},0
+API rate limit check passed for user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+ERROR: SSL certificate expired for {domain},1
+User {user_id} successfully logged in from {ip_address},0
+HTTP GET request to {endpoint} returned status 200,0
+File {filename} uploaded successfully by user {user_id},0
+Configuration loaded from {config_file},0
+User {user_id} accessed resource {resource},0
+ERROR: Network timeout connecting to {service_name},1
+API rate limit check passed for user {user_id},0
+API rate limit check passed for user {user_id},0
+Email sent to {email} successfully,0
+ALERT: Suspicious activity detected from {ip_address},1
+Backup completed for database {db_name},0
+ERROR: Invalid authentication token for user {user_id},1
+CRITICAL: Database connection failed after 10 retries,1
+HTTP POST request to {endpoint} completed successfully,0
+Database connection established for user {user_id},0
+Email sent to {email} successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} successfully logged in from {ip_address},0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+API rate limit check passed for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+ALERT: Suspicious activity detected from {ip_address},1
+Service {service_name} started on port {port},0
+CRITICAL: Data corruption detected in {db_name},1
+User {user_id} accessed resource {resource},0
+API rate limit check passed for user {user_id},0
+CRITICAL: Disk space critically low: 94%,1
+CRITICAL: Disk space critically low: 85%,1
+User {user_id} successfully logged in from {ip_address},0
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} logged out successfully,0
+Configuration loaded from {config_file},0
+ALERT: Multiple failed login attempts for user {user_id},1
+Database connection established for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+Email sent to {email} successfully,0
+ALERT: Unusual data access pattern detected,1
+HTTP POST request to {endpoint} completed successfully,0
+ALERT: Unusual data access pattern detected,1
+User {user_id} successfully logged in from {ip_address},0
+API rate limit check passed for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+ERROR: Network timeout connecting to {service_name},1
+User {user_id} logged out successfully,0
+API rate limit check passed for user {user_id},0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+User {user_id} logged out successfully,0
+Background task {task_name} completed successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+Service {service_name} started on port {port},0
+ERROR: Network timeout connecting to {service_name},1
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+Service {service_name} started on port {port},0
+User {user_id} logged out successfully,0
+User {user_id} accessed resource {resource},0
+User {user_id} logged out successfully,0
+User {user_id} accessed resource {resource},0
+Email sent to {email} successfully,0
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+Service {service_name} started on port {port},0
+Health check passed for service {service_name},0
+Database connection established for user {user_id},0
+CRITICAL: Data corruption detected in {db_name},1
+HTTP GET request to {endpoint} returned status 200,0
+ALERT: Suspicious activity detected from {ip_address},1
+Database connection established for user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+Background task {task_name} completed successfully,0
+ALERT: Potential SQL injection attempt from {ip_address},1
+ERROR: API rate limit exceeded for user {user_id},1
+Backup completed for database {db_name},0
+Backup completed for database {db_name},0
+Email sent to {email} successfully,0
+File {filename} uploaded successfully by user {user_id},0
+Cache hit for key {cache_key},0
+Configuration loaded from {config_file},0
+ERROR: Unauthorized access attempt from {ip_address},1
+Service {service_name} started on port {port},0
+HTTP POST request to {endpoint} completed successfully,0
+API rate limit check passed for user {user_id},0
+Health check passed for service {service_name},0
+User {user_id} accessed resource {resource},0
+Configuration loaded from {config_file},0
+ALERT: Unusual data access pattern detected,1
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+Configuration loaded from {config_file},0
+Background task {task_name} completed successfully,0
+User {user_id} logged out successfully,0
+API rate limit check passed for user {user_id},0
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+Cache hit for key {cache_key},0
+Service {service_name} started on port {port},0
+API rate limit check passed for user {user_id},0
+Email sent to {email} successfully,0
+Email sent to {email} successfully,0
+ALERT: Unusual data access pattern detected,1
+ERROR: Memory usage exceeded threshold: 1638MB,1
+Health check passed for service {service_name},0
+Service {service_name} started on port {port},0
+API rate limit check passed for user {user_id},0
+Configuration loaded from {config_file},0
+File {filename} uploaded successfully by user {user_id},0
+CRITICAL: Data corruption detected in {db_name},1
+User {user_id} successfully logged in from {ip_address},0
+Backup completed for database {db_name},0
+Cache hit for key {cache_key},0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+User {user_id} accessed resource {resource},0
+Cache hit for key {cache_key},0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: API rate limit exceeded for user {user_id},1
+API rate limit check passed for user {user_id},0
+User {user_id} successfully logged in from {ip_address},0
+ERROR: Unauthorized access attempt from {ip_address},1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} accessed resource {resource},0
+API rate limit check passed for user {user_id},0
+Backup completed for database {db_name},0
+Background task {task_name} completed successfully,0
+User {user_id} accessed resource {resource},0
+File {filename} uploaded successfully by user {user_id},0
+Backup completed for database {db_name},0
+User {user_id} successfully logged in from {ip_address},0
+Service {service_name} started on port {port},0
+Service {service_name} started on port {port},0
+Service {service_name} started on port {port},0
+API rate limit check passed for user {user_id},0
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} logged out successfully,0
+Background task {task_name} completed successfully,0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+Cache hit for key {cache_key},0
+User {user_id} successfully logged in from {ip_address},0
+Configuration loaded from {config_file},0
+Database connection established for user {user_id},0
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+Health check passed for service {service_name},0
+Service {service_name} started on port {port},0
+User {user_id} accessed resource {resource},0
+Cache hit for key {cache_key},0
+HTTP POST request to {endpoint} completed successfully,0
+Service {service_name} started on port {port},0
+ALERT: Multiple failed login attempts for user {user_id},1
+User {user_id} accessed resource {resource},0
+ALERT: Multiple failed login attempts for user {user_id},1
+Cache hit for key {cache_key},0
+HTTP POST request to {endpoint} completed successfully,0
+ALERT: Multiple failed login attempts for user {user_id},1
+Configuration loaded from {config_file},0
+User {user_id} successfully logged in from {ip_address},0
+Email sent to {email} successfully,0
+Background task {task_name} completed successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+Background task {task_name} completed successfully,0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+Configuration loaded from {config_file},0
+Background task {task_name} completed successfully,0
+Health check passed for service {service_name},0
+HTTP POST request to {endpoint} completed successfully,0
+API rate limit check passed for user {user_id},0
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+ERROR: API rate limit exceeded for user {user_id},1
+Background task {task_name} completed successfully,0
+Database connection established for user {user_id},0
+User {user_id} logged out successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+Service {service_name} started on port {port},0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: File {filename} not found during upload,1
+CRITICAL: Data corruption detected in {db_name},1
+File {filename} uploaded successfully by user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} successfully logged in from {ip_address},0
+Backup completed for database {db_name},0
+Service {service_name} started on port {port},0
+ALERT: Suspicious activity detected from {ip_address},1
+Health check passed for service {service_name},0
+API rate limit check passed for user {user_id},0
+ERROR: Memory usage exceeded threshold: 1366MB,1
+Service {service_name} started on port {port},0
+Configuration loaded from {config_file},0
+File {filename} uploaded successfully by user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+Backup completed for database {db_name},0
+Background task {task_name} completed successfully,0
+Cache hit for key {cache_key},0
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+Service {service_name} started on port {port},0
+ERROR: API rate limit exceeded for user {user_id},1
+User {user_id} accessed resource {resource},0
+Cache hit for key {cache_key},0
+Cache hit for key {cache_key},0
+User {user_id} successfully logged in from {ip_address},0
+Backup completed for database {db_name},0
+Email sent to {email} successfully,0
+ERROR: File {filename} not found during upload,1
+Email sent to {email} successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+Cache hit for key {cache_key},0
+User {user_id} accessed resource {resource},0
+CRITICAL: Disk space critically low: 99%,1
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: SSL certificate expired for {domain},1
+Service {service_name} started on port {port},0
+User {user_id} successfully logged in from {ip_address},0
+CRITICAL: Data corruption detected in {db_name},1
+Configuration loaded from {config_file},0
+Database connection established for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+Service {service_name} started on port {port},0
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+Cache hit for key {cache_key},0
+Health check passed for service {service_name},0
+Backup completed for database {db_name},0
+Database connection established for user {user_id},0
+User {user_id} logged out successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} successfully logged in from {ip_address},0
+Cache hit for key {cache_key},0
+ERROR: Network timeout connecting to {service_name},1
+Service {service_name} started on port {port},0
+Email sent to {email} successfully,0
+Health check passed for service {service_name},0
+CRITICAL: Data corruption detected in {db_name},1
+Configuration loaded from {config_file},0
+Email sent to {email} successfully,0
+User {user_id} logged out successfully,0
+Service {service_name} started on port {port},0
+HTTP GET request to {endpoint} returned status 200,0
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+ERROR: Memory usage exceeded threshold: 504MB,1
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} logged out successfully,0
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+ERROR: Invalid authentication token for user {user_id},1
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} logged out successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+File {filename} uploaded successfully by user {user_id},0
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+ALERT: Potential SQL injection attempt from {ip_address},1
+Health check passed for service {service_name},0
+User {user_id} successfully logged in from {ip_address},0
+Background task {task_name} completed successfully,0
+Background task {task_name} completed successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+ERROR: API rate limit exceeded for user {user_id},1
+Database connection established for user {user_id},0
+Configuration loaded from {config_file},0
+ERROR: Memory usage exceeded threshold: 984MB,1
+ALERT: Unusual data access pattern detected,1
+ERROR: File {filename} not found during upload,1
+Backup completed for database {db_name},0
+Database connection established for user {user_id},0
+API rate limit check passed for user {user_id},0
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+Backup completed for database {db_name},0
+Health check passed for service {service_name},0
+Database connection established for user {user_id},0
+Email sent to {email} successfully,0
+User {user_id} accessed resource {resource},0
+User {user_id} successfully logged in from {ip_address},0
+Health check passed for service {service_name},0
+CRITICAL: Database connection failed after 10 retries,1
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} successfully logged in from {ip_address},0
+Email sent to {email} successfully,0
+Backup completed for database {db_name},0
+HTTP GET request to {endpoint} returned status 200,0
+Service {service_name} started on port {port},0
+File {filename} uploaded successfully by user {user_id},0
+CRITICAL: Data corruption detected in {db_name},1
+ALERT: Suspicious activity detected from {ip_address},1
+Database connection established for user {user_id},0
+Backup completed for database {db_name},0
+User {user_id} logged out successfully,0
+ERROR: Invalid authentication token for user {user_id},1
+API rate limit check passed for user {user_id},0
+ALERT: Potential SQL injection attempt from {ip_address},1
+User {user_id} accessed resource {resource},0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: File {filename} not found during upload,1
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+Backup completed for database {db_name},0
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+Database connection established for user {user_id},0
+Health check passed for service {service_name},0
+Configuration loaded from {config_file},0
+ALERT: Multiple failed login attempts for user {user_id},1
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} successfully logged in from {ip_address},0
+HTTP GET request to {endpoint} returned status 200,0
+ALERT: Unusual data access pattern detected,1
+User {user_id} logged out successfully,0
+Background task {task_name} completed successfully,0
+Cache hit for key {cache_key},0
+ALERT: Suspicious activity detected from {ip_address},1
+HTTP GET request to {endpoint} returned status 200,0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+API rate limit check passed for user {user_id},0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+Health check passed for service {service_name},0
+ERROR: SSL certificate expired for {domain},1
+User {user_id} logged out successfully,0
+User {user_id} logged out successfully,0
+User {user_id} logged out successfully,0
+API rate limit check passed for user {user_id},0
+Backup completed for database {db_name},0
+User {user_id} accessed resource {resource},0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+Service {service_name} started on port {port},0
+File {filename} uploaded successfully by user {user_id},0
+ALERT: Unusual data access pattern detected,1
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: Unauthorized access attempt from {ip_address},1
+Service {service_name} started on port {port},0
+User {user_id} successfully logged in from {ip_address},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+ERROR: Memory usage exceeded threshold: 1332MB,1
+ERROR: File {filename} not found during upload,1
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} successfully logged in from {ip_address},0
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+Background task {task_name} completed successfully,0
+ALERT: Potential SQL injection attempt from {ip_address},1
+ALERT: Multiple failed login attempts for user {user_id},1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} accessed resource {resource},0
+Email sent to {email} successfully,0
+Email sent to {email} successfully,0
+Service {service_name} started on port {port},0
+Database connection established for user {user_id},0
+ERROR: Unauthorized access attempt from {ip_address},1
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+Background task {task_name} completed successfully,0
+Email sent to {email} successfully,0
+ERROR: Unauthorized access attempt from {ip_address},1
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+CRITICAL: Disk space critically low: 92%,1
+Cache hit for key {cache_key},0
+ERROR: Unauthorized access attempt from {ip_address},1
+Service {service_name} started on port {port},0
+Service {service_name} started on port {port},0
+Health check passed for service {service_name},0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+ALERT: Multiple failed login attempts for user {user_id},1
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+ALERT: Multiple failed login attempts for user {user_id},1
+Background task {task_name} completed successfully,0
+Service {service_name} started on port {port},0
+Configuration loaded from {config_file},0
+Cache hit for key {cache_key},0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+Email sent to {email} successfully,0
+Cache hit for key {cache_key},0
+Email sent to {email} successfully,0
+Cache hit for key {cache_key},0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+File {filename} uploaded successfully by user {user_id},0
+CRITICAL: Database connection failed after 3 retries,1
+Cache hit for key {cache_key},0
+ERROR: Unauthorized access attempt from {ip_address},1
+User {user_id} successfully logged in from {ip_address},0
+CRITICAL: Data corruption detected in {db_name},1
+HTTP GET request to {endpoint} returned status 200,0
+Backup completed for database {db_name},0
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+ALERT: Suspicious activity detected from {ip_address},1
+ERROR: API rate limit exceeded for user {user_id},1
+User {user_id} accessed resource {resource},0
+ERROR: Memory usage exceeded threshold: 620MB,1
+Email sent to {email} successfully,0
+Backup completed for database {db_name},0
+Email sent to {email} successfully,0
+ALERT: Potential SQL injection attempt from {ip_address},1
+API rate limit check passed for user {user_id},0
+Cache hit for key {cache_key},0
+ALERT: Unusual data access pattern detected,1
+Database connection established for user {user_id},0
+CRITICAL: Disk space critically low: 85%,1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} accessed resource {resource},0
+User {user_id} successfully logged in from {ip_address},0
+ERROR: File {filename} not found during upload,1
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: Invalid authentication token for user {user_id},1
+ERROR: Memory usage exceeded threshold: 837MB,1
+User {user_id} accessed resource {resource},0
+ALERT: Suspicious activity detected from {ip_address},1
+File {filename} uploaded successfully by user {user_id},0
+ERROR: Memory usage exceeded threshold: 837MB,1
+ALERT: Suspicious activity detected from {ip_address},1
+Backup completed for database {db_name},0
+ALERT: Unusual data access pattern detected,1
+ERROR: Unauthorized access attempt from {ip_address},1
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: Unauthorized access attempt from {ip_address},1
+User {user_id} logged out successfully,0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+Email sent to {email} successfully,0
+ERROR: API rate limit exceeded for user {user_id},1
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+Email sent to {email} successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+Background task {task_name} completed successfully,0
+User {user_id} logged out successfully,0
+User {user_id} logged out successfully,0
+Database connection established for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+Cache hit for key {cache_key},0
+Background task {task_name} completed successfully,0
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+Configuration loaded from {config_file},0
+API rate limit check passed for user {user_id},0
+CRITICAL: Database connection failed after 5 retries,1
+File {filename} uploaded successfully by user {user_id},0
+Health check passed for service {service_name},0
+ERROR: Invalid authentication token for user {user_id},1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+Email sent to {email} successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+Configuration loaded from {config_file},0
+File {filename} uploaded successfully by user {user_id},0
+Service {service_name} started on port {port},0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} logged out successfully,0
+CRITICAL: Database connection failed after 3 retries,1
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} accessed resource {resource},0
+User {user_id} logged out successfully,0
+Database connection established for user {user_id},0
+Cache hit for key {cache_key},0
+File {filename} uploaded successfully by user {user_id},0
+CRITICAL: Database connection failed after 5 retries,1
+Cache hit for key {cache_key},0
+ERROR: Memory usage exceeded threshold: 1084MB,1
+API rate limit check passed for user {user_id},0
+Background task {task_name} completed successfully,0
+Backup completed for database {db_name},0
+File {filename} uploaded successfully by user {user_id},0
+ALERT: Potential SQL injection attempt from {ip_address},1
+User {user_id} accessed resource {resource},0
+User {user_id} accessed resource {resource},0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+Background task {task_name} completed successfully,0
+Database connection established for user {user_id},0
+CRITICAL: Database connection failed after 5 retries,1
+User {user_id} logged out successfully,0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+Backup completed for database {db_name},0
+Backup completed for database {db_name},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+HTTP POST request to {endpoint} completed successfully,0
+HTTP POST request to {endpoint} completed successfully,0
+API rate limit check passed for user {user_id},0
+Database connection established for user {user_id},0
+API rate limit check passed for user {user_id},0
+ERROR: API rate limit exceeded for user {user_id},1
+Email sent to {email} successfully,0
+ERROR: Unauthorized access attempt from {ip_address},1
+ALERT: Suspicious activity detected from {ip_address},1
+CRITICAL: Disk space critically low: 94%,1
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+Database connection established for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+Health check passed for service {service_name},0
+CRITICAL: Data corruption detected in {db_name},1
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+ALERT: Suspicious activity detected from {ip_address},1
+File {filename} uploaded successfully by user {user_id},0
+ERROR: SSL certificate expired for {domain},1
+ERROR: API rate limit exceeded for user {user_id},1
+Cache hit for key {cache_key},0
+ALERT: Suspicious activity detected from {ip_address},1
+Configuration loaded from {config_file},0
+API rate limit check passed for user {user_id},0
+ERROR: Memory usage exceeded threshold: 1276MB,1
+Backup completed for database {db_name},0
+Service {service_name} started on port {port},0
+CRITICAL: Database connection failed after 5 retries,1
+User {user_id} successfully logged in from {ip_address},0
+File {filename} uploaded successfully by user {user_id},0
+Database connection established for user {user_id},0
+User {user_id} logged out successfully,0
+Configuration loaded from {config_file},0
+ERROR: Invalid authentication token for user {user_id},1
+Email sent to {email} successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: File {filename} not found during upload,1
+ERROR: File {filename} not found during upload,1
+Database connection established for user {user_id},0
+Health check passed for service {service_name},0
+Cache hit for key {cache_key},0
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+Email sent to {email} successfully,0
+ERROR: Invalid authentication token for user {user_id},1
+Cache hit for key {cache_key},0
+Cache hit for key {cache_key},0
+HTTP GET request to {endpoint} returned status 200,0
+HTTP POST request to {endpoint} completed successfully,0
+Cache hit for key {cache_key},0
+Health check passed for service {service_name},0
+Database connection established for user {user_id},0
+Cache hit for key {cache_key},0
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+ERROR: SSL certificate expired for {domain},1
+ERROR: API rate limit exceeded for user {user_id},1
+Service {service_name} started on port {port},0
+Database connection established for user {user_id},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: Unauthorized access attempt from {ip_address},1
+ALERT: Multiple failed login attempts for user {user_id},1
+ALERT: Unusual data access pattern detected,1
+Service {service_name} started on port {port},0
+ERROR: Invalid authentication token for user {user_id},1
+CRITICAL: Data corruption detected in {db_name},1
+User {user_id} accessed resource {resource},0
+ERROR: API rate limit exceeded for user {user_id},1
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+Health check passed for service {service_name},0
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+Backup completed for database {db_name},0
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+CRITICAL: Data corruption detected in {db_name},1
+CRITICAL: Data corruption detected in {db_name},1
+ALERT: Unusual data access pattern detected,1
+CRITICAL: Data corruption detected in {db_name},1
+HTTP POST request to {endpoint} completed successfully,0
+User {user_id} successfully logged in from {ip_address},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} accessed resource {resource},0
+Database connection established for user {user_id},0
+User {user_id} accessed resource {resource},0
+Email sent to {email} successfully,0
+Email sent to {email} successfully,0
+ERROR: Memory usage exceeded threshold: 937MB,1
+Service {service_name} started on port {port},0
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+ERROR: Memory usage exceeded threshold: 1043MB,1
+Service {service_name} started on port {port},0
+File {filename} uploaded successfully by user {user_id},0
+Backup completed for database {db_name},0
+Backup completed for database {db_name},0
+ALERT: Suspicious activity detected from {ip_address},1
+Backup completed for database {db_name},0
+Background task {task_name} completed successfully,0
+Database connection established for user {user_id},0
+Service {service_name} started on port {port},0
+Email sent to {email} successfully,0
+Configuration loaded from {config_file},0
+ERROR: File {filename} not found during upload,1
+Health check passed for service {service_name},0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} successfully logged in from {ip_address},0
+Database connection established for user {user_id},0
+Backup completed for database {db_name},0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+HTTP POST request to {endpoint} completed successfully,0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+ERROR: Invalid authentication token for user {user_id},1
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+Email sent to {email} successfully,0
+Health check passed for service {service_name},0
+Database connection established for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+Backup completed for database {db_name},0
+Service {service_name} started on port {port},0
+Background task {task_name} completed successfully,0
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+Backup completed for database {db_name},0
+User {user_id} successfully logged in from {ip_address},0
+ERROR: Network timeout connecting to {service_name},1
+Background task {task_name} completed successfully,0
+CRITICAL: Data corruption detected in {db_name},1
+ERROR: Network timeout connecting to {service_name},1
+User {user_id} accessed resource {resource},0
+ALERT: Unusual data access pattern detected,1
+HTTP POST request to {endpoint} completed successfully,0
+Cache hit for key {cache_key},0
+User {user_id} logged out successfully,0
+Database connection established for user {user_id},0
+Background task {task_name} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+Service {service_name} started on port {port},0
+User {user_id} successfully logged in from {ip_address},0
+ALERT: Unusual data access pattern detected,1
+User {user_id} logged out successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+Service {service_name} started on port {port},0
+User {user_id} accessed resource {resource},0
+Cache hit for key {cache_key},0
+User {user_id} successfully logged in from {ip_address},0
+Background task {task_name} completed successfully,0
+User {user_id} logged out successfully,0
+User {user_id} accessed resource {resource},0
+API rate limit check passed for user {user_id},0
+ALERT: Unusual data access pattern detected,1
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+ERROR: Unauthorized access attempt from {ip_address},1
+Cache hit for key {cache_key},0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} logged out successfully,0
+User {user_id} successfully logged in from {ip_address},0
+Background task {task_name} completed successfully,0
+Background task {task_name} completed successfully,0
+Database connection established for user {user_id},0
+File {filename} uploaded successfully by user {user_id},0
+ERROR: Memory usage exceeded threshold: 620MB,1
+Backup completed for database {db_name},0
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+User {user_id} accessed resource {resource},0
+Backup completed for database {db_name},0
+CRITICAL: Data corruption detected in {db_name},1
+ERROR: Unauthorized access attempt from {ip_address},1
+Health check passed for service {service_name},0
+File {filename} uploaded successfully by user {user_id},0
+Background task {task_name} completed successfully,0
+Cache hit for key {cache_key},0
+Service {service_name} started on port {port},0
+API rate limit check passed for user {user_id},0
+User {user_id} logged out successfully,0
+File {filename} uploaded successfully by user {user_id},0
+Database connection established for user {user_id},0
+HTTP POST request to {endpoint} completed successfully,0
+Background task {task_name} completed successfully,0
+CRITICAL: Database connection failed after 3 retries,1
+Backup completed for database {db_name},0
+HTTP POST request to {endpoint} completed successfully,0
+Health check passed for service {service_name},0
+Backup completed for database {db_name},0
+User {user_id} successfully logged in from {ip_address},0
+User {user_id} logged out successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+HTTP GET request to {endpoint} returned status 200,0
+HTTP GET request to {endpoint} returned status 200,0
+Service {service_name} started on port {port},0
+ALERT: Unusual data access pattern detected,1
+ALERT: Suspicious activity detected from {ip_address},1
+HTTP GET request to {endpoint} returned status 200,0
+ERROR: File {filename} not found during upload,1
+HTTP POST request to {endpoint} completed successfully,0
+ERROR: Memory usage exceeded threshold: 937MB,1
+Email sent to {email} successfully,0
+ERROR: File {filename} not found during upload,1
+API rate limit check passed for user {user_id},0
+Database connection established for user {user_id},0
+CRITICAL: Service {service_name} crashed with exit code {error_code},1
+Service {service_name} started on port {port},0
+Email sent to {email} successfully,0
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} successfully logged in from {ip_address},0
+HTTP GET request to {endpoint} returned status 200,0
+API rate limit check passed for user {user_id},0
+API rate limit check passed for user {user_id},0
+Health check passed for service {service_name},0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+User {user_id} accessed resource {resource},0
+ERROR: Unauthorized access attempt from {ip_address},1
+HTTP GET request to {endpoint} returned status 200,0
+HTTP POST request to {endpoint} completed successfully,0
+File {filename} uploaded successfully by user {user_id},0
+API rate limit check passed for user {user_id},0
+Backup completed for database {db_name},0
+HTTP POST request to {endpoint} completed successfully,0
+Health check passed for service {service_name},0
+ALERT: Potential SQL injection attempt from {ip_address},1
+Health check passed for service {service_name},0
+Health check passed for service {service_name},0
+ERROR: Unauthorized access attempt from {ip_address},1
+HTTP GET request to {endpoint} returned status 200,0
+User {user_id} successfully logged in from {ip_address},0
+HTTP GET request to {endpoint} returned status 200,0
+Configuration loaded from {config_file},0
+User {user_id} logged out successfully,0
+Backup completed for database {db_name},0
+Background task {task_name} completed successfully,0
+API rate limit check passed for user {user_id},0
+ALERT: Potential SQL injection attempt from {ip_address},1
+Backup completed for database {db_name},0
+Configuration loaded from {config_file},0
+Service {service_name} started on port {port},0
+Cache hit for key {cache_key},0
+Health check passed for service {service_name},0
+Backup completed for database {db_name},0
+HTTP POST request to {endpoint} completed successfully,0
+Health check passed for service {service_name},0
+Configuration loaded from {config_file},0
+Health check passed for service {service_name},0
+Background task {task_name} completed successfully,0
+Configuration loaded from {config_file},0
+HTTP GET request to {endpoint} returned status 200,0
+Email sent to {email} successfully,0
+ALERT: Unusual data access pattern detected,1
+User {user_id} accessed resource {resource},0
+Database connection established for user {user_id},0

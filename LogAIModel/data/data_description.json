@@ -1,0 +1,29 @@
+{
+  "datasets": {
+    "train_logs.csv": {
+      "samples": 1000,
+      "anomaly_rate": 0.1,
+      "description": "Main training dataset with timestamps"
+    },
+    "test_logs.csv": {
+      "samples": 200,
+      "anomaly_rate": 0.15,
+      "description": "Test dataset for model evaluation"
+    },
+    "streaming_logs.csv": {
+      "samples": 9578,
+      "duration_hours": 48,
+      "description": "Time-series streaming data simulation"
+    },
+    "demo_logs.csv": {
+      "samples": 1000,
+      "anomaly_rate": 0.2,
+      "description": "Small dataset for quick demos"
+    }
+  },
+  "columns": {
+    "message": "Raw log message text",
+    "label": "Binary label (0=normal, 1=anomaly)",
+    "timestamp": "Message timestamp (where applicable)"
+  }
+}

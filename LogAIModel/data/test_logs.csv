@@ -1,0 +1,201 @@
+message,label
+[2025-09-15 05:54:12] API rate limit check passed for user {user_id},0
+[2025-09-15 07:48:34] User {user_id} successfully logged in from {ip_address},0
+[2025-09-14 23:20:32] Cache hit for key {cache_key},0
+[2025-09-15 08:30:43] User {user_id} logged out successfully,0
+[2025-09-14 20:08:07] Email sent to {email} successfully,0
+[2025-09-15 05:10:38] Email sent to {email} successfully,0
+[2025-09-14 20:51:03] Database connection established for user {user_id},0
+[2025-09-14 23:41:49] ERROR: Network timeout connecting to {service_name},1
+[2025-09-15 11:24:20] ALERT: Multiple failed login attempts for user {user_id},1
+[2025-09-15 14:43:30] Service {service_name} started on port {port},0
+[2025-09-15 03:35:07] User {user_id} accessed resource {resource},0
+[2025-09-15 02:51:24] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 02:05:35] Background task {task_name} completed successfully,0
+[2025-09-15 08:09:38] User {user_id} logged out successfully,0
+[2025-09-15 07:22:09] ERROR: Memory usage exceeded threshold: 1366MB,1
+[2025-09-15 18:05:30] ALERT: Unusual data access pattern detected,1
+[2025-09-14 19:42:09] User {user_id} successfully logged in from {ip_address},0
+[2025-09-15 15:43:52] Service {service_name} started on port {port},0
+[2025-09-15 04:24:29] Database connection established for user {user_id},0
+[2025-09-15 11:10:57] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 07:58:51] Email sent to {email} successfully,0
+[2025-09-15 15:30:20] Email sent to {email} successfully,0
+[2025-09-15 15:55:18] Background task {task_name} completed successfully,0
+[2025-09-15 13:24:37] User {user_id} accessed resource {resource},0
+[2025-09-15 05:40:07] Service {service_name} started on port {port},0
+[2025-09-15 15:30:02] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-14 22:11:40] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 09:27:18] User {user_id} logged out successfully,0
+[2025-09-14 23:55:20] User {user_id} logged out successfully,0
+[2025-09-15 11:18:29] Email sent to {email} successfully,0
+[2025-09-15 17:53:15] Backup completed for database {db_name},0
+[2025-09-15 14:45:16] User {user_id} logged out successfully,0
+[2025-09-15 15:11:25] Cache hit for key {cache_key},0
+[2025-09-15 06:17:44] Health check passed for service {service_name},0
+[2025-09-15 16:24:09] User {user_id} successfully logged in from {ip_address},0
+[2025-09-15 11:48:11] Service {service_name} started on port {port},0
+[2025-09-15 06:36:38] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 00:35:10] Cache hit for key {cache_key},0
+[2025-09-15 00:10:59] Background task {task_name} completed successfully,0
+[2025-09-15 07:14:39] Backup completed for database {db_name},0
+[2025-09-15 15:07:07] Email sent to {email} successfully,0
+[2025-09-15 02:01:36] ERROR: File {filename} not found during upload,1
+[2025-09-15 00:39:52] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 09:34:36] User {user_id} logged out successfully,0
+[2025-09-15 09:00:40] Database connection established for user {user_id},0
+[2025-09-15 18:33:10] ERROR: Memory usage exceeded threshold: 1084MB,1
+[2025-09-15 13:30:22] User {user_id} accessed resource {resource},0
+[2025-09-15 16:57:00] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 15:09:54] Backup completed for database {db_name},0
+[2025-09-15 17:04:29] Background task {task_name} completed successfully,0
+[2025-09-15 07:52:07] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 06:05:35] ALERT: Suspicious activity detected from {ip_address},1
+[2025-09-14 21:02:02] Backup completed for database {db_name},0
+[2025-09-15 16:36:17] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 11:03:59] Email sent to {email} successfully,0
+[2025-09-15 16:45:27] Cache hit for key {cache_key},0
+[2025-09-15 06:55:00] Configuration loaded from {config_file},0
+[2025-09-15 11:19:01] Email sent to {email} successfully,0
+[2025-09-15 13:48:06] ERROR: Memory usage exceeded threshold: 1366MB,1
+[2025-09-14 19:30:48] User {user_id} accessed resource {resource},0
+[2025-09-14 20:56:14] Health check passed for service {service_name},0
+[2025-09-15 08:59:14] Database connection established for user {user_id},0
+[2025-09-15 14:44:31] API rate limit check passed for user {user_id},0
+[2025-09-15 01:59:13] Database connection established for user {user_id},0
+[2025-09-14 20:41:14] API rate limit check passed for user {user_id},0
+[2025-09-15 17:21:40] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 05:00:41] API rate limit check passed for user {user_id},0
+[2025-09-15 14:26:48] ALERT: Unusual data access pattern detected,1
+[2025-09-15 15:42:09] API rate limit check passed for user {user_id},0
+[2025-09-15 16:59:27] API rate limit check passed for user {user_id},0
+[2025-09-15 15:48:37] Configuration loaded from {config_file},0
+[2025-09-15 09:17:01] Email sent to {email} successfully,0
+[2025-09-14 19:21:33] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 13:33:43] Cache hit for key {cache_key},0
+[2025-09-15 14:41:21] User {user_id} logged out successfully,0
+[2025-09-15 15:07:29] Configuration loaded from {config_file},0
+[2025-09-14 23:13:57] Database connection established for user {user_id},0
+[2025-09-15 05:33:52] Backup completed for database {db_name},0
+[2025-09-15 07:31:05] Configuration loaded from {config_file},0
+[2025-09-14 20:19:01] Cache hit for key {cache_key},0
+[2025-09-15 10:52:32] API rate limit check passed for user {user_id},0
+[2025-09-14 23:25:50] Background task {task_name} completed successfully,0
+[2025-09-14 23:13:37] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 05:08:52] CRITICAL: Disk space critically low: 96%,1
+[2025-09-15 07:14:08] ERROR: SSL certificate expired for {domain},1
+[2025-09-15 05:14:09] User {user_id} successfully logged in from {ip_address},0
+[2025-09-14 22:40:15] Backup completed for database {db_name},0
+[2025-09-14 23:11:25] Health check passed for service {service_name},0
+[2025-09-15 09:02:03] ALERT: Suspicious activity detected from {ip_address},1
+[2025-09-15 17:10:27] Background task {task_name} completed successfully,0
+[2025-09-15 12:05:50] Background task {task_name} completed successfully,0
+[2025-09-15 13:13:40] Email sent to {email} successfully,0
+[2025-09-14 20:30:35] User {user_id} successfully logged in from {ip_address},0
+[2025-09-14 23:22:03] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 02:50:02] Email sent to {email} successfully,0
+[2025-09-14 21:32:49] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 03:29:16] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 14:24:34] Email sent to {email} successfully,0
+[2025-09-15 18:03:23] Cache hit for key {cache_key},0
+[2025-09-15 16:55:01] Service {service_name} started on port {port},0
+[2025-09-15 07:19:08] Service {service_name} started on port {port},0
+[2025-09-15 16:04:13] Service {service_name} started on port {port},0
+[2025-09-15 12:30:16] Email sent to {email} successfully,0
+[2025-09-14 19:16:31] Health check passed for service {service_name},0
+[2025-09-15 07:59:14] Backup completed for database {db_name},0
+[2025-09-15 11:57:36] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 07:49:52] File {filename} uploaded successfully by user {user_id},0
+[2025-09-14 19:46:20] Service {service_name} started on port {port},0
+[2025-09-14 20:31:56] Background task {task_name} completed successfully,0
+[2025-09-15 06:43:47] Cache hit for key {cache_key},0
+[2025-09-15 12:56:25] Background task {task_name} completed successfully,0
+[2025-09-14 21:21:57] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 14:16:43] ERROR: SSL certificate expired for {domain},1
+[2025-09-15 02:57:15] Configuration loaded from {config_file},0
+[2025-09-15 10:40:30] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 07:00:55] Cache hit for key {cache_key},0
+[2025-09-15 05:12:58] Email sent to {email} successfully,0
+[2025-09-15 01:49:00] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 06:05:27] User {user_id} accessed resource {resource},0
+[2025-09-15 11:03:10] Database connection established for user {user_id},0
+[2025-09-15 02:52:43] API rate limit check passed for user {user_id},0
+[2025-09-15 04:17:55] API rate limit check passed for user {user_id},0
+[2025-09-15 12:09:44] Configuration loaded from {config_file},0
+[2025-09-15 13:45:23] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 15:36:04] Health check passed for service {service_name},0
+[2025-09-15 09:37:34] Email sent to {email} successfully,0
+[2025-09-15 02:12:59] ERROR: Network timeout connecting to {service_name},1
+[2025-09-14 22:39:37] Service {service_name} started on port {port},0
+[2025-09-15 11:39:12] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 06:25:02] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 11:50:25] API rate limit check passed for user {user_id},0
+[2025-09-15 05:41:42] Service {service_name} started on port {port},0
+[2025-09-15 12:49:44] User {user_id} accessed resource {resource},0
+[2025-09-14 20:32:22] Backup completed for database {db_name},0
+[2025-09-14 21:32:27] Health check passed for service {service_name},0
+[2025-09-15 17:06:56] Background task {task_name} completed successfully,0
+[2025-09-15 06:18:20] Database connection established for user {user_id},0
+[2025-09-15 14:12:36] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 17:24:22] Service {service_name} started on port {port},0
+[2025-09-15 16:44:34] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 03:38:42] ERROR: File {filename} not found during upload,1
+[2025-09-15 04:17:41] CRITICAL: Data corruption detected in {db_name},1
+[2025-09-15 12:28:25] ERROR: Network timeout connecting to {service_name},1
+[2025-09-15 12:58:04] Database connection established for user {user_id},0
+[2025-09-15 06:17:18] Database connection established for user {user_id},0
+[2025-09-15 12:58:42] Background task {task_name} completed successfully,0
+[2025-09-15 05:35:26] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 09:21:06] User {user_id} logged out successfully,0
+[2025-09-15 06:03:19] Backup completed for database {db_name},0
+[2025-09-15 03:41:46] User {user_id} accessed resource {resource},0
+[2025-09-15 07:34:08] ERROR: Memory usage exceeded threshold: 1996MB,1
+[2025-09-15 14:59:20] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 06:35:28] Health check passed for service {service_name},0
+[2025-09-15 00:24:15] Health check passed for service {service_name},0
+[2025-09-14 23:43:33] User {user_id} logged out successfully,0
+[2025-09-15 18:22:35] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 15:05:27] CRITICAL: Disk space critically low: 85%,1
+[2025-09-15 11:55:05] User {user_id} logged out successfully,0
+[2025-09-15 11:41:14] Cache hit for key {cache_key},0
+[2025-09-15 02:05:52] User {user_id} accessed resource {resource},0
+[2025-09-15 14:04:49] ALERT: Potential SQL injection attempt from {ip_address},1
+[2025-09-15 13:26:19] API rate limit check passed for user {user_id},0
+[2025-09-15 16:55:58] User {user_id} logged out successfully,0
+[2025-09-15 05:11:31] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 17:30:14] User {user_id} accessed resource {resource},0
+[2025-09-15 16:42:07] Backup completed for database {db_name},0
+[2025-09-14 23:32:46] Background task {task_name} completed successfully,0
+[2025-09-15 00:48:34] Service {service_name} started on port {port},0
+[2025-09-15 12:06:44] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 15:40:09] Service {service_name} started on port {port},0
+[2025-09-15 14:05:35] Configuration loaded from {config_file},0
+[2025-09-15 00:29:03] Health check passed for service {service_name},0
+[2025-09-15 05:55:50] Database connection established for user {user_id},0
+[2025-09-14 20:19:29] Database connection established for user {user_id},0
+[2025-09-15 15:30:58] User {user_id} successfully logged in from {ip_address},0
+[2025-09-15 00:00:09] CRITICAL: Data corruption detected in {db_name},1
+[2025-09-14 20:05:11] User {user_id} successfully logged in from {ip_address},0
+[2025-09-15 00:14:27] Email sent to {email} successfully,0
+[2025-09-15 17:14:01] Service {service_name} started on port {port},0
+[2025-09-14 20:12:04] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-15 00:57:21] User {user_id} accessed resource {resource},0
+[2025-09-15 00:54:10] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 17:34:49] HTTP POST request to {endpoint} completed successfully,0
+[2025-09-15 06:47:43] File {filename} uploaded successfully by user {user_id},0
+[2025-09-15 04:20:14] User {user_id} accessed resource {resource},0
+[2025-09-15 18:29:26] Configuration loaded from {config_file},0
+[2025-09-15 02:30:10] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 08:44:10] Database connection established for user {user_id},0
+[2025-09-15 03:42:32] Background task {task_name} completed successfully,0
+[2025-09-15 06:03:01] File {filename} uploaded successfully by user {user_id},0
+[2025-09-14 23:21:15] Database connection established for user {user_id},0
+[2025-09-15 15:07:55] CRITICAL: Service {service_name} crashed with exit code {error_code},1
+[2025-09-14 21:48:31] API rate limit check passed for user {user_id},0
+[2025-09-15 15:32:57] ERROR: Unauthorized access attempt from {ip_address},1
+[2025-09-15 12:18:02] Background task {task_name} completed successfully,0
+[2025-09-14 22:35:00] User {user_id} successfully logged in from {ip_address},0
+[2025-09-15 12:39:23] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 00:28:16] HTTP GET request to {endpoint} returned status 200,0
+[2025-09-15 12:17:53] ERROR: Invalid authentication token for user {user_id},1
+[2025-09-15 12:41:17] HTTP POST request to {endpoint} completed successfully,0

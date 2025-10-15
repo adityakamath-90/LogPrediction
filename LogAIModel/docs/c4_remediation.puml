@@ -1,0 +1,15 @@
+@startuml c4_remediation
+actor "User" as user
+rectangle "Android App" {
+  rectangle "Log Processor"
+  rectangle "Remediation Engine"
+}
+rectangle "Assets" {
+  rectangle "remediation_guide.json"
+}
+user --> "Android App" : Inputs log
+"Android App" --> "Log Processor" : Processes log
+"Log Processor" --> "Remediation Engine" : Detects anomaly
+"Remediation Engine" --> "remediation_guide.json" : Loads patterns
+"Remediation Engine" --> user : Suggests remediation
+@enduml

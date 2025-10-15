@@ -1,0 +1,58 @@
+{
+  "remediations": {
+    "database": {
+      "patterns": ["database", "connection", "sql", "query", "timeout"],
+      "remediation": "Check database server status and network connectivity. Verify connection string and credentials.",
+      "severity": "high"
+    },
+    "memory": {
+      "patterns": ["memory", "outofmemory", "heap", "oom"],
+      "remediation": "Restart the application. Check for memory leaks and optimize resource usage.",
+      "severity": "critical"
+    },
+    "network": {
+      "patterns": ["network", "http", "timeout", "connection refused", "socket"],
+      "remediation": "Check network connectivity. Verify API endpoint availability and firewall settings.",
+      "severity": "high"
+    },
+    "permission": {
+      "patterns": ["permission", "denied", "unauthorized", "forbidden", "403"],
+      "remediation": "Verify user permissions and access rights. Check authentication token validity.",
+      "severity": "medium"
+    },
+    "null_pointer": {
+      "patterns": ["null", "nullpointer", "npe"],
+      "remediation": "Review code for null safety. Add null checks or use optional types.",
+      "severity": "medium"
+    },
+    "file_not_found": {
+      "patterns": ["file not found", "filenotfound", "no such file"],
+      "remediation": "Verify file path and existence. Check file permissions and directory structure.",
+      "severity": "medium"
+    },
+    "api_error": {
+      "patterns": ["api", "500", "502", "503", "504", "internal server"],
+      "remediation": "Check API server status. Review server logs and retry with exponential backoff.",
+      "severity": "high"
+    },
+    "authentication": {
+      "patterns": ["authentication", "login", "token", "expired", "401"],
+      "remediation": "Re-authenticate user. Refresh authentication tokens and verify credentials.",
+      "severity": "high"
+    },
+    "timeout": {
+      "patterns": ["timeout", "timed out"],
+      "remediation": "Increase timeout duration. Check service availability and network latency.",
+      "severity": "medium"
+    },
+    "configuration": {
+      "patterns": ["config", "configuration", "missing property", "invalid setting"],
+      "remediation": "Review configuration files. Ensure all required properties are set correctly.",
+      "severity": "medium"
+    }
+  },
+  "default_remediation": {
+    "remediation": "Review logs for details. Contact support if issue persists.",
+    "severity": "low"
+  }
+}

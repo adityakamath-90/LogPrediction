@@ -1,0 +1,30 @@
+{
+  "title": "Log Anomaly Detection Embeddings - Usage Guide",
+  "overview": "This package contains pre-trained Word2Vec embeddings for log anomaly detection.",
+  "files": {
+    "embeddings/": "Binary embedding matrix and vocabulary files",
+    "word_lookup.json": "Fast lookup table for common words",
+    "embedding_config.json": "Configuration and metadata"
+  },
+  "usage_steps": [
+    "1. Load the embedding configuration from embedding_config.json",
+    "2. For common words: use word_lookup.json for fast access",
+    "3. For rare words: load from binary files in embeddings/ directory",
+    "4. Process log messages: tokenize, clean, and convert to embeddings",
+    "5. Average word embeddings to get message-level embedding",
+    "6. Apply the same scaler used during training",
+    "7. Feed to TFLite anomaly detection model"
+  ],
+  "android_implementation": {
+    "load_lookup_table": "Parse word_lookup.json to HashMap<String, float[]>",
+    "load_binary_embeddings": "Read embeddings.bin as float32 array",
+    "message_processing": "Tokenize -> lookup embeddings -> average -> scale",
+    "memory_optimization": "Use lookup table for frequent words only"
+  },
+  "performance_tips": [
+    "Cache frequently used embeddings in memory",
+    "Use lookup table for 80% of common words",
+    "Fallback to binary search for rare words",
+    "Consider quantization for memory-constrained devices"
+  ]
+}

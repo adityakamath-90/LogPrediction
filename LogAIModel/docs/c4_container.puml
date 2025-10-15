@@ -1,0 +1,27 @@
+@startuml c4_container
+rectangle "LogPrediction System" {
+  rectangle "Android App" {
+    rectangle "UI"
+    rectangle "Log Processor"
+    rectangle "TFLite Model Loader"
+    rectangle "Remediation Engine"
+  }
+  rectangle "ML Pipeline" {
+    rectangle "Data Preprocessing"
+    rectangle "Embeddings Trainer"
+    rectangle "Anomaly Detector"
+    rectangle "Remediation Predictor"
+    rectangle "Model Exporter"
+  }
+  rectangle "Assets (Models, Embeddings, Remediation Guide)"
+}
+
+actor "User"
+
+"User" --> "Android App" : Uses
+"Android App" --> "Assets (Models, Embeddings, Remediation Guide)" : Loads models, embeddings, remediation guide
+"ML Pipeline" --> "Assets (Models, Embeddings, Remediation Guide)" : Exports models, embeddings, remediation guide
+"Android App" --> "Remediation Engine" : Suggests remediation for anomalies
+"Remediation Engine" --> "Assets (Models, Embeddings, Remediation Guide)" : Uses remediation_guide.json
+
+@enduml

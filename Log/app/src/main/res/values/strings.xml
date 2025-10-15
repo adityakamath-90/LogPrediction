@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Log Anomaly Detection</string>
+    <string name="check_log">Analyze Log</string>
+    <string name="load_sample">Load Sample</string>
+    <string name="enter_log">Enter Log Message</string>
+    <string name="results">Analysis Results</string>
+    <string name="status">Status</string>
+    <string name="anomaly_detected">⚠️ Anomaly Detected</string>
+    <string name="normal_log">✓ Normal Log</string>
+    <string name="remediation">Remediation</string>
+    <string name="notification_channel_name">Anomaly Detection Alerts</string>
+    <string name="notification_channel_desc">Notifications for detected log anomalies</string>
+</resources>

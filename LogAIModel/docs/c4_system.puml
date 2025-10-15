@@ -1,0 +1,16 @@
+@startuml c4_system
+rectangle "LogPrediction System" {
+  rectangle "Android App (Log)" as androidApp
+  rectangle "ML Pipeline (LogAIModel)" as mlPipeline
+  rectangle "Remediation Logic" as remediation
+  rectangle "Assets (Models, Embeddings, Remediation Guide)" as assets
+}
+
+actor "User" as user
+
+user --> androidApp : Uses
+mlPipeline --> assets : Exports models, embeddings, remediation guide
+androidApp --> assets : Loads models, embeddings, remediation guide
+androidApp --> remediation : Suggests remediation for anomalies
+remediation --> assets : Uses remediation_guide.json
+@enduml

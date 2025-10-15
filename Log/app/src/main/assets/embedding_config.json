@@ -1,0 +1,14 @@
+{
+  "embedding_dimension": 258,
+  "vocabulary_size": 258,
+  "files": {
+    "embeddings_binary": "embeddings/",
+    "lookup_table": "word_lookup.json"
+  },
+  "usage_instructions": {
+    "preprocessing": "Tokenize and clean log messages as in training",
+    "embedding_lookup": "Use lookup table for common words, binary for others",
+    "averaging": "Average word embeddings for message-level embedding",
+    "normalization": "Apply same scaler used during training"
+  }
+}

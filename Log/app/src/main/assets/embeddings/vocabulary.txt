@@ -1,0 +1,258 @@
+user
+user_id
+accessed
+resource
+user user_id
+user_id accessed
+accessed resource
+resource resource
+configuration
+loaded
+from
+config_file
+configuration loaded
+loaded from
+from config_file
+http
+post
+request
+endpoint
+completed
+successfully
+http post
+post request
+request endpoint
+endpoint completed
+completed successfully
+service
+service_name
+started
+port
+service service_name
+service_name started
+started port
+port port
+backup
+database
+db_name
+backup completed
+completed database
+database db_name
+logged
+ip_address
+user_id successfully
+successfully logged
+logged from
+from ip_address
+get
+returned
+status
+200
+http get
+get request
+endpoint returned
+returned status
+status 200
+background
+task
+task_name
+background task
+task task_name
+task_name completed
+health
+check
+passed
+health check
+check passed
+passed service
+email
+sent
+email sent
+sent email
+email successfully
+api
+rate
+limit
+api rate
+rate limit
+limit check
+passed user
+connection
+established
+database connection
+connection established
+established user
+file
+filename
+uploaded
+file filename
+filename uploaded
+uploaded successfully
+successfully user
+error
+memory
+usage
+exceeded
+threshold
+1494mb
+error memory
+memory usage
+usage exceeded
+exceeded threshold
+threshold 1494mb
+cache
+hit
+key
+cache_key
+cache hit
+hit key
+key cache_key
+out
+user_id logged
+logged out
+out successfully
+error api
+limit exceeded
+exceeded user
+unauthorized
+access
+attempt
+error unauthorized
+unauthorized access
+access attempt
+attempt from
+network
+timeout
+connecting
+error network
+network timeout
+timeout connecting
+connecting service_name
+critical
+data
+corruption
+detected
+critical data
+data corruption
+corruption detected
+detected db_name
+invalid
+authentication
+token
+error invalid
+invalid authentication
+authentication token
+token user
+alert
+potential
+sql
+injection
+alert potential
+potential sql
+sql injection
+injection attempt
+crashed
+exit
+code
+error_code
+critical service
+service_name crashed
+crashed exit
+exit code
+code error_code
+suspicious
+activity
+alert suspicious
+suspicious activity
+activity detected
+detected from
+1366mb
+threshold 1366mb
+multiple
+failed
+login
+attempts
+alert multiple
+multiple failed
+failed login
+login attempts
+attempts user
+disk
+space
+critically
+low
+85
+critical disk
+disk space
+space critically
+critically low
+low 85
+after
+10
+retries
+critical database
+connection failed
+failed after
+after 10
+10 retries
+ssl
+certificate
+expired
+domain
+error ssl
+ssl certificate
+certificate expired
+expired domain
+unusual
+pattern
+alert unusual
+unusual data
+data access
+access pattern
+pattern detected
+not
+found
+during
+upload
+error file
+filename not
+not found
+found during
+during upload
+96
+low 96
+1638mb
+threshold 1638mb
+87
+low 87
+after retries
+1043mb
+threshold 1043mb
+98
+low 98
+840mb
+threshold 840mb
+937mb
+threshold 937mb
+94
+low 94
+1926mb
+threshold 1926mb
+1996mb
+threshold 1996mb
+1431mb
+threshold 1431mb
+99
+low 99
+1084mb
+threshold 1084mb
+837mb
+threshold 837mb
+92
+low 92
+88
+low 88
+93
+low 93
+1321mb
+threshold 1321mb

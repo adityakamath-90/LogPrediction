@@ -1,0 +1,19 @@
+@startuml c4_component_ml_pipeline
+rectangle "ML Pipeline" {
+  rectangle "data_preprocessing.py"
+  rectangle "embeddings_training.py"
+  rectangle "anomaly_detection.py"
+  rectangle "remediation_prediction.py"
+  rectangle "model_conversion.py"
+  rectangle "embedding_export.py"
+  rectangle "sample_data.py"
+}
+
+"data_preprocessing.py" --> "embeddings_training.py" : Provides tokenized logs
+"embeddings_training.py" --> "anomaly_detection.py" : Provides embeddings
+"anomaly_detection.py" --> "remediation_prediction.py" : Anomaly flags for remediation
+"remediation_prediction.py" --> "model_conversion.py" : Remediation logic for export
+"model_conversion.py" --> "embedding_export.py" : TFLite model for export
+"sample_data.py" --> "data_preprocessing.py" : Generates synthetic logs
+
+@enduml

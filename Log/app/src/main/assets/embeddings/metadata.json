@@ -1,0 +1,10 @@
+{
+  "vocabulary_size": 258,
+  "embedding_dimension": 258,
+  "data_type": "float32",
+  "format": "binary",
+  "files": {
+    "embeddings": "embeddings.bin",
+    "vocabulary": "vocabulary.txt"
+  }
+}
